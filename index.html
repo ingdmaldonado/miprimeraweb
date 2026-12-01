@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sabores de Catamarca — Productos regionales</title>
+  <meta name="description" content="Productos regionales de Catamarca: nueces, dulce de cayote, aceitunas, aceite de oliva, vino tinto y alfajores artesanales.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO: el nombre y los enlaces de arriba -->
+  <header class="cabecera">
+    <a class="marca" href="#inicio">
+      <span class="marca-icono" aria-hidden="true">🌿</span>
+      <span class="marca-texto">
+        Sabores de Catamarca
+        <small>Productos regionales</small>
+      </span>
+    </a>
+
+    <nav class="menu">
+      <a href="#productos">Productos</a>
+      <a href="#pedir">Cómo pedir</a>
+      <a class="boton boton-chico" data-whatsapp href="#pedir">Pedir</a>
+    </nav>
+  </header>
+
+  <!-- PORTADA: la primera pantalla que se ve -->
+  <section class="portada" id="inicio">
+    <p class="etiqueta">Hecho en casa, en el norte argentino</p>
+    <h1>Sabores de Catamarca</h1>
+    <p class="bajada">
+      Nueces, dulce de cayote, aceitunas, aceite de oliva, vino tinto y alfajores.
+      Productos de nuestra tierra, directo a tu mesa.
+    </p>
+    <a class="boton" href="#productos">Ver los productos</a>
+  </section>
+
+  <main>
+    <!-- PRODUCTOS: las tarjetas se arman solas con lo que está en script.js -->
+    <section class="seccion" id="productos">
+      <h2>Nuestros productos</h2>
+      <p class="ayuda">Tocá una tarjeta para ver más fotos, la descripción y el botón para pedir.</p>
+      <div class="grilla" id="grilla"></div>
+    </section>
+
+    <!-- CÓMO PEDIR: tres pasos simples -->
+    <section class="seccion seccion-pasos" id="pedir">
+      <h2>Cómo pedir</h2>
+      <ol class="pasos">
+        <li>
+          <b>Elegí el producto</b>
+          <span>Tocá la tarjeta y mirá las fotos y el precio.</span>
+        </li>
+        <li>
+          <b>Escribinos</b>
+          <span>Usá el botón de WhatsApp y contanos qué querés y cuánto.</span>
+        </li>
+        <li>
+          <b>Coordinamos la entrega</b>
+          <span>Acordamos el pago y el envío en Catamarca o a domicilio.</span>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <p class="pie-nombre">Sabores de Catamarca</p>
+    <p class="pie-contacto">
+      WhatsApp <a data-whatsapp href="#pedir">+54 9 383 400-0000</a> ·
+      Correo <a href="mailto:ventas@ejemplo.com">ventas@ejemplo.com</a>
+    </p>
+    <p class="nota">
+      Página de ejemplo: los precios, el teléfono y el correo son provisorios.
+      Reemplazalos por los tuyos antes de compartirla.
+    </p>
+
+    <details class="creditos">
+      <summary>Autores de las fotos</summary>
+      <ul>
+        <li>Nueces, foto 1: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons</li>
+        <li>Nueces, foto 2: Billjones94 · CC BY-SA 4.0 · Wikimedia Commons</li>
+        <li>Nueces, foto 3: Simon Speed · CC0 · Wikimedia Commons</li>
+        <li>Dulce de cayote, foto 1: Embajada de EEUU en la Argentina · CC BY 2.0 · Wikimedia Commons</li>
+        <li>Dulce de cayote, foto 2: Romina Edith Domini · CC BY 2.0 · Wikimedia Commons</li>
+        <li>Dulce de cayote, foto 3: Hanay · CC BY-SA 4.0 · Wikimedia Commons</li>
+        <li>Aceite de oliva, foto 1: margenauer from Pixabay · CC0 · Wikimedia Commons</li>
+        <li>Aceite de oliva, foto 2: Lemone · CC BY-SA 4.0 · Wikimedia Commons</li>
+        <li>Aceitunas, foto 1: Shixart1985 · CC BY 2.0 · Wikimedia Commons</li>
+        <li>Vino tinto, foto 1: Evan Swigart · CC BY 2.0 · Wikimedia Commons</li>
+        <li>Vino tinto, foto 2: congerdesign · CC0 · Wikimedia Commons</li>
+        <li>Vino tinto, foto 3: Bhullargraphic · CC BY-SA 4.0 · Wikimedia Commons</li>
+        <li>Alfajores, foto 1: קרלוס הגדול · CC BY-SA 3.0 · Wikimedia Commons</li>
+        <li>Alfajores, foto 2: El Pantera · CC BY-SA 4.0 · Wikimedia Commons</li>
+      </ul>
+    </details>
+  </footer>
+
+  <!-- VENTANA QUE SE ABRE AL TOCAR UN PRODUCTO -->
+  <dialog class="detalle" id="detalle">
+    <button type="button" class="cerrar" id="cerrar" aria-label="Cerrar">✕</button>
+    <img class="detalle-foto" id="detalle-foto" alt="">
+    <div class="detalle-minis" id="detalle-minis"></div>
+    <h2 id="detalle-nombre" class="detalle-nombre"></h2>
+    <p class="detalle-precio" id="detalle-precio"></p>
+    <p class="detalle-texto" id="detalle-texto"></p>
+    <a class="boton" id="detalle-pedir" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
